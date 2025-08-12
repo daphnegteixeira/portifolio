@@ -26,6 +26,7 @@ PhD candidate specializing in **Automatic Speech Recognition (ASR)**, **Natural 
 🔹 **Domain-Specific ASR Error Analysis** — Improving recognition of specialized vocabulary under noisy conditions for multiple languages.  
 🔹 **ASR for Low-Resource Creoles** — Experimental pipelines using public and synthetic datasets to replicate fieldwork and improve transcription accuracy.  
 🔹 **LLM-Integrated Speech Processing** — Exploring ASR-to-LLM workflows for enhanced transcription, text mining, and information extraction.
+
 ---
 
 ## 🌍 Languages
@@ -34,7 +35,7 @@ PhD candidate specializing in **Automatic Speech Recognition (ASR)**, **Natural 
 ---
 
 ## 📫 Let’s Connect
-[![LinkedIn](https://www.linkedin.com/in/daphnegteixeira/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daphne%20G.%20Teixeira-blue)](https://www.linkedin.com/in/daphnegteixeira/)  
 📧 weirddaphne@gmail.com
 
 ---
