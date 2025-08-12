@@ -23,10 +23,9 @@ PhD candidate specializing in **Automatic Speech Recognition (ASR)**, **Natural 
 ---
 
 ## 🗂 Selected Projects (privacy-safe case studies)
-🔹 **Domain-Specific ASR Error Analysis** — Improving recognition of specialized vocabulary under noisy conditions.  
-🔹 **Multilingual NER with Weak Supervision** — Cross-lingual named entity recognition with minimal labeled data.  
-🔹 **ASR for Low-Resource Creoles** — Experimental pipelines using public/synthetic datasets to replicate fieldwork scenarios.
-
+🔹 **Domain-Specific ASR Error Analysis** — Improving recognition of specialized vocabulary under noisy conditions for multiple languages.  
+🔹 **ASR for Low-Resource Creoles** — Experimental pipelines using public and synthetic datasets to replicate fieldwork and improve transcription accuracy.  
+🔹 **LLM-Integrated Speech Processing** — Exploring ASR-to-LLM workflows for enhanced transcription, text mining, and information extraction.
 ---
 
 ## 🌍 Languages
